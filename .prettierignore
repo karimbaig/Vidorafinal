@@ -1,0 +1,14 @@
+node_modules
+dist
+.output
+.vinxi
+.oj-cache
+.tanstack
+.nitro
+.lovable
+pnpm-lock.yaml
+package-lock.json
+bun.lock
+routeTree.gen.ts
+
+src/integrations/supabase/
